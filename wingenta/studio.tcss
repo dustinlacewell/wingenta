@@ -1,0 +1,71 @@
+Screen { background: #090916; color: #edeaff; }
+#deck { height: 3; background: #16132c; padding: 0 1; align-vertical: middle; }
+#brand, #brand-short { width: auto; height: 3; content-align: left middle; margin-right: 2; text-style: bold; }
+#brand-short { display: none; }
+#status { width: 1fr; height: 3; content-align: left middle; color: #77f4ff; text-style: bold; }
+#status.waiting { color: #ff91da; }
+#status.on-air { color: #7affc1; }
+#deck Button { margin-left: 1; min-width: 11; }
+#transport { min-width: 13; }
+#meters { height: 2; padding: 0 2; background: #100e23; align-vertical: middle; }
+.mark { width: 4; height: 1; color: #9fa4da; }
+#meters .mark { color: #77f4ff; width: 3; }
+#meters ProgressBar { width: 1fr; margin-right: 1; }
+#meters ProgressBar Bar { width: 1fr; }
+#meters .bar--bar { color: #41deee; }
+#meters #output-meter .bar--bar { color: #eb69be; }
+.meter-value { width: 11; color: #d8caee; }
+#telemetry { height: 1; padding: 0 2; background: #1b1530; }
+#telemetry > Static { width: auto; margin-right: 3; color: #beb2dc; }
+#telemetry > Static.alert { color: #ff9dc5; text-style: bold; }
+#workspace { height: 1fr; }
+TabbedContent, TabPane, VerticalScroll { height: 1fr; }
+TabPane { padding: 0; }
+VerticalScroll { padding: 1 1; }
+#dashboard { padding: 0 1; }
+.split { height: auto; }
+.card { width: 1fr; height: auto; margin: 0 1 1 0; padding: 0 1 1 1; border-top: solid #4a3d77; background: #111024; }
+.card:last-of-type { margin-right: 0; }
+.card:focus-within { border-top: solid #a35aa8; }
+.card.-voice, .card.-perform { height: 11; padding-bottom: 0; margin-bottom: 0; }
+.card.-voice { width: 4fr; border-top: solid #a05291; border-title-color: #ff91da; }
+.card.-perform { width: 5fr; border-top: solid #347a98; border-title-color: #77f4ff; }
+.card.-mirror { width: 100%; padding: 0 1; margin-bottom: 0; border-top: solid #a05291; }
+.card.-session { width: 100%; margin-bottom: 0; padding-bottom: 0; border-title-color: #ff91da; }
+.card.-technical { width: 100%; }
+.heading { color: #77f4ff; text-style: bold; height: 2; content-align: left bottom; }
+.row { height: 3; align-vertical: middle; }
+.row Button { margin-left: 1; min-width: 8; }
+.row Input, .row Select { width: 1fr; }
+.row .row-label { width: 7; height: 3; content-align: left middle; color: #aaa3cd; }
+.row .toggle-label { width: 1fr; color: #d9cff1; }
+.preset-row { height: 2; }
+.preset-row Input { margin-left: 1; padding: 0 1; }
+.numbers { grid-size: 2; grid-columns: 1fr 1fr; grid-gutter: 1 1; height: auto; }
+.live-grid { grid-gutter: 0 1; }
+.-perform .live-grid { margin-top: 1; }
+.choice-control { height: 4; }
+.choice-control Label { height: 1; }
+.status-line { height: 1; color: #afa7d0; }
+#mirror-controls { width: 4fr; min-width: 35; height: 2; margin-right: 1; }
+#mirror-row { height: 1; }
+#mirror-label { width: auto; margin-right: 2; color: #ff91da; text-style: bold; }
+#mirror-mode { width: auto; height: 1; layout: horizontal; background: transparent; padding: 0; }
+#mirror-mode RadioButton { width: auto; height: 1; }
+#mirror-mode RadioButton.-on .toggle--label { text-style: bold; }
+#mirror-line { height: 1; }
+#mirror-status { width: 1fr; color: #ff91da; }
+#mirror-progress { width: 12; height: 1; }
+#mirror-blend { width: 5fr; }
+#mirror-blend Slider { padding: 0; }
+#mirror-progress Bar { width: 1fr; }
+#mirror-progress .bar--bar { color: #ff72cb; }
+#midi-mappings { height: auto; color: #afa7d0; }
+#feedback { display: none; height: auto; max-height: 3; padding: 0 2; color: #ffafd9; }
+Footer { background: #17132d; }
+.compact .split { layout: vertical; }
+.compact .card { width: 1fr; margin-right: 0; }
+.compact #mirror-controls, .compact #mirror-blend { width: 100%; min-width: 0; margin-right: 0; }
+.compact #brand { display: none; }
+.compact #brand-short { display: block; }
+.compact #telemetry > Static { margin-right: 1; }

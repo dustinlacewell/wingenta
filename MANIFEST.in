@@ -1,0 +1,6 @@
+include *.cmd
+graft docs
+graft scripts
+graft tests
+graft tools
+global-exclude *.py[cod]

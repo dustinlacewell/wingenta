@@ -1,0 +1,27 @@
+# Python environments and build products
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.coverage
+.pytest_cache/
+
+# Local audio, model downloads, and Studio state
+artifacts/
+*.wav
+*.safetensors
+assets/
+community/
+studio-state.json
+studio-presets.json
+studio-midi.json
+
+# Editor and machine-local files
+.env
+.env.*
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
